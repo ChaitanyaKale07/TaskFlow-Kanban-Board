@@ -10,35 +10,31 @@
 <body>
 <div class="app-shell">
 <header class="topbar">
-  <a class="brand" href="#"><span class="brand-mark">✓</span><span>Task<span class="brand-accent">Flow</span></span></a>
-  <div class="topbar-right"><span class="workspace-label">MY WORKSPACE</span><div class="avatar">CK</div></div>
+<a class="brand" href="#"><span class="brand-mark">✓</span><span>Task<span class="brand-accent">Flow</span></span></a>
+<div class="topbar-right"><span class="workspace-label">MY WORKSPACE</span><div class="avatar">CK</div></div>
 </header>
 <main class="main-content">
-  <section class="page-heading">
-    <div><p class="eyebrow">PROJECT OVERVIEW</p><h1>My Tasks</h1><p class="subtitle">Plan your work. Make progress. Get things done.</p></div>
-    <div class="date-chip"><span class="date-dot"></span> Your personal workspace</div>
-  </section>
-  <section class="add-task-panel">
-    <div class="form-heading"><div class="form-icon">＋</div><div><h2>Add a task</h2><p>Capture something you need to get done.</p></div></div>
-    <form class="task-form" id="task-form">
-      <label class="sr-only" for="task-input">Task title</label>
-      <input id="task-input" name="title" type="text" placeholder="What needs to be done?" maxlength="100" autocomplete="off" required>
-      <label class="sr-only" for="task-priority">Priority</label>
-      <select id="task-priority" name="priority"><option value="medium">Medium priority</option><option value="low">Low priority</option><option value="high">High priority</option></select>
-      <button type="submit" class="add-button">＋ <span>Add task</span></button>
-    </form>
-    <p class="form-note" id="form-message" aria-live="polite">New tasks will be added to To Do.</p>
-  </section>
-  <section class="board-section" aria-label="Kanban board">
-    <div class="board-toolbar"><h2>Board</h2><span class="board-total" id="board-total">0 tasks in this workspace</span></div>
-    <div class="board" id="board">
-      <section class="column todo-column" data-status="todo"><div class="column-header"><div class="column-title-wrap"><span class="column-indicator todo-indicator"></span><h3>To Do</h3><span class="task-count" id="count-todo">0</span></div><span class="column-menu">•••</span></div><div class="card-list" id="list-todo"></div></section>
-      <section class="column progress-column" data-status="doing"><div class="column-header"><div class="column-title-wrap"><span class="column-indicator progress-indicator"></span><h3>In Progress</h3><span class="task-count" id="count-doing">0</span></div><span class="column-menu">•••</span></div><div class="card-list" id="list-doing"></div></section>
-      <section class="column done-column" data-status="done"><div class="column-header"><div class="column-title-wrap"><span class="column-indicator done-indicator"></span><h3>Done</h3><span class="task-count" id="count-done">0</span></div><span class="column-menu">•••</span></div><div class="card-list" id="list-done"></div></section>
-    </div>
-  </section>
-  <footer class="page-footer">Made to keep your work moving <span>✦</span></footer>
-</main>
-</div>
-</body>
-</html>
+<section class="page-heading"><div><p class="eyebrow">PROJECT OVERVIEW</p><h1>My Tasks</h1><p class="subtitle">Plan your work. Make progress. Get things done.</p></div><div class="date-chip"><span class="date-dot"></span> Your personal workspace</div></section>
+<section class="add-task-panel">
+<div class="form-heading"><div class="form-icon">＋</div><div><h2>Add a task</h2><p>Capture something you need to get done.</p></div></div>
+<form class="task-form" id="task-form">
+<label class="sr-only" for="task-input">Task title</label>
+<input id="task-input" name="title" type="text" placeholder="What needs to be done?" maxlength="100" autocomplete="off" required>
+<label class="sr-only" for="task-priority">Priority</label>
+<select id="task-priority" name="priority"><option value="medium">Medium priority</option><option value="low">Low priority</option><option value="high">High priority</option></select>
+<button type="submit" class="add-button">＋ <span>Add task</span></button>
+</form>
+<p class="form-note" id="form-message" aria-live="polite">New tasks will be added to To Do.</p>
+</section>
+<section class="board-section" aria-label="Kanban board">
+<div class="board-toolbar"><h2>Board</h2><span class="board-total" id="board-total">0 tasks in this workspace</span></div>
+<div class="board-controls"><input type="search" id="search-input" placeholder="Search tasks..." aria-label="Search tasks by title"><button type="button" id="import-button">Import Sample Tasks</button></div>
+<p class="form-note" id="import-message" aria-live="polite"></p>
+<div class="board" id="board">
+<section class="column todo-column" data-status="todo"><div class="column-header"><div class="column-title-wrap"><span class="column-indicator todo-indicator"></span><h3>To Do</h3><span class="task-count" id="count-todo">0</span></div><span class="column-menu">•••</span></div><div class="card-list" id="list-todo"></div></section>
+<section class="column progress-column" data-status="doing"><div class="column-header"><div class="column-title-wrap"><span class="column-indicator progress-indicator"></span><h3>In Progress</h3><span class="task-count" id="count-doing">0</span></div><span class="column-menu">•••</span></div><div class="card-list" id="list-doing"></div></section>
+<section class="column done-column" data-status="done"><div class="column-header"><div class="column-title-wrap"><span class="column-indicator done-indicator"></span><h3>Done</h3><span class="task-count" id="count-done">0</span></div><span class="column-menu">•••</span></div><div class="card-list" id="list-done"></div></section>
+</div></section>
+<footer class="page-footer">Made to keep your work moving <span>✦</span></footer>
+</main></div>
+</body></html>

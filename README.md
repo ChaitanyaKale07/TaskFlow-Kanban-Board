@@ -1,25 +1,35 @@
 # TaskFlow – Collaborative Sprint & Kanban Workspace
 
-A Kanban board built with HTML, CSS, and vanilla JavaScript.
+A responsive Kanban task management application built using HTML, CSS, and JavaScript.
 
 ## Week 1
-- Static three-column board layout.
-- Reusable task-card styles and colour-coded priority labels.
-- Responsive layout for smaller screens.
+- Created a responsive three-column Kanban board.
+- Designed task cards with priority labels.
 
 ## Week 2
-- Stores task data in an array of objects.
-- Uses `render()` to build the board from the array.
-- Adds tasks without reloading the page and rejects blank titles.
-- Moves tasks between To Do, In Progress, and Done.
-- Deletes tasks after confirmation.
-- Updates column counts and total task count automatically.
-- Uses event delegation and `data-*` attributes for card actions.
+- Added dynamic task creation.
+- Implemented task movement between columns.
+- Added task deletion with confirmation.
+- Updated task counts dynamically.
 
-## Run locally
-Open this folder in VS Code and launch `index.html` with Live Server, or open `index.html` directly in a browser.
+## Week 3
+- Implemented localStorage to save tasks after page refresh.
+- Added API integration using Fetch API.
+- Imported five sample tasks from JSONPlaceholder.
+- Added loading and error messages during API requests.
+- Implemented live task searching by title.
+- Used JSON.stringify() and JSON.parse() for data storage.
 
-No dependencies or build tools are required.
+## Features
+- Add, move, and delete tasks.
+- Select task priority.
+- Automatically save tasks.
+- Import sample tasks from a public API.
+- Search tasks by title.
+- Responsive Kanban board.
 
-## Note
-Tasks are held in a JavaScript array for this week's exercise. Refreshing the page resets the board to the six sample tasks; saving tasks permanently is outside this week's scope.
+## Run Locally
+Open the project in VS Code and launch `index.html` using Live Server.
+
+## Technologies
+HTML, CSS, JavaScript, localStorage, Fetch API, Git, and GitHub.
