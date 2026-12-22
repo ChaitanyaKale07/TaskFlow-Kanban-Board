@@ -29,14 +29,6 @@ The link becomes active after GitHub finishes its first deployment.
 3. Open `index.html` with the VS Code Live Server extension, or open the file in a browser.
 4. Use the same browser and origin to retain Local Storage data.
 
-## Screenshot
-
-Add a screenshot of the finished board at `screenshots/taskflow-board.png` and display it here:
-
-`![TaskFlow Kanban Board](screenshots/taskflow-board.png)`
-
-To capture it, open the app in your browser, arrange a few sample tasks across the columns, and take a screenshot.
-
 ## Internship
 
 This project was built during the remote [web development internship](https://www.skill-me-intern.in/internships/full-stack-web-development) at [SkillMe](https://www.skill-me-intern.in/). Each weekly milestone was reviewed and approved by the SkillMe team.
@@ -48,3 +40,9 @@ Verified Proof of Work: https://www.skill-me-intern.in/portfolio.html?student_id
 ## Built With
 
 HTML, CSS, JavaScript, Local Storage, Fetch API, and the HTML Drag and Drop API.
+
+## Live Demo
+
+🚀 Try TaskFlow here:
+
+https://ChaitanyaKale07.github.io/TaskFlow-Kanban-Board/
