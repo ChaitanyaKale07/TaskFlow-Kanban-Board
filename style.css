@@ -1,552 +1,654 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
 
 :root {
-    --page-bg: #f5f6fb;
-    --surface: #fff;
-    --text: #202238;
-    --muted: #85889b;
-    --border: #e8e9f1;
-    --primary: #6558e8;
-    --primary-dark: #5144d1;
-    --high: #e45b68;
-    --medium: #e4a33b;
-    --low: #3aaf83;
-    --shadow: 0 10px 30px rgba(36,39,73,.06);
+  --page-bg: #f5f6fb;
+  --surface: #fff;
+  --text: #202238;
+  --muted: #85889b;
+  --border: #e8e9f1;
+  --primary: #6558e8;
+  --primary-dark: #5144d1;
+  --high: #e45b68;
+  --medium: #e4a33b;
+  --low: #3aaf83;
+  --shadow: 0 10px 30px rgba(36, 39, 73, .06);
 }
 
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
-    margin: 0;
-    background: var(--page-bg);
-    color: var(--text);
-    font-family: 'DM Sans', Arial, sans-serif;
+  margin: 0;
+  background: var(--page-bg);
+  color: var(--text);
+  font-family: 'DM Sans', Arial, sans-serif;
 }
 
 button,
 input,
 select {
-    font: inherit;
+  font: inherit;
 }
 
 button {
-    cursor: pointer;
+  cursor: pointer;
 }
+
+/* App Layout */
 
 .app-shell {
-    min-height: 100vh;
+  min-height: 100vh;
 }
 
-/* Topbar */
+/* Top Navigation */
+
 .topbar {
-    height: 70px;
-    padding: 0 6%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background: #fff;
-    border-bottom: 1px solid var(--border);
+  height: 70px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-bottom: 1px solid var(--border);
 }
 
 .brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: var(--text);
-    text-decoration: none;
-    font-size: 20px;
-    font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 800;
 }
 
 .brand-mark {
-    width: 30px;
-    height: 30px;
-    display: grid;
-    place-items: center;
-    border-radius: 9px;
-    background: var(--primary);
-    color: #fff;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: var(--primary);
+  color: #fff;
 }
 
 .brand-accent {
-    color: var(--primary);
+  color: var(--primary);
 }
 
 .topbar-right {
-    display: flex;
-    align-items: center;
-    gap: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
 }
 
 .workspace-label {
-    color: var(--muted);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 1.2px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
 }
 
 .avatar {
-    width: 34px;
-    height: 34px;
-    display: grid;
-    place-items: center;
-    border-radius: 50%;
-    background: #eeeaff;
-    color: var(--primary);
-    font-size: 12px;
-    font-weight: 800;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #eeeaff;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 800;
 }
 
 /* Main Content */
+
 .main-content {
-    width: min(1180px, 90%);
-    margin: 42px auto;
+  width: min(1180px, 90%);
+  margin: 42px auto;
 }
 
 .page-heading {
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 20px;
-    margin-bottom: 28px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 28px;
 }
 
 .eyebrow {
-    margin: 0 0 8px;
-    color: var(--primary);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 1.5px;
+  margin: 0 0 8px;
+  color: var(--primary);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
 }
 
 h1 {
-    margin: 0;
-    font-size: 34px;
-    letter-spacing: -1.2px;
+  margin: 0;
+  font-size: 34px;
+  letter-spacing: -1.2px;
 }
 
 .subtitle {
-    margin: 8px 0 0;
-    color: var(--muted);
-    font-size: 13px;
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 13px;
 }
 
 .date-chip {
-    padding: 10px 14px;
-    border: 1px solid var(--border);
-    border-radius: 30px;
-    background: #fff;
-    color: var(--muted);
-    font-size: 11px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  background: #fff;
+  color: var(--muted);
+  font-size: 11px;
 }
 
 .date-dot {
-    display: inline-block;
-    width: 7px;
-    height: 7px;
-    margin-right: 7px;
-    border-radius: 50%;
-    background: var(--low);
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 7px;
+  border-radius: 50%;
+  background: var(--low);
 }
 
-/* Add Task Panel */
+/* Add Task Form */
+
 .add-task-panel {
-    padding: 22px;
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    background: #fff;
-    box-shadow: var(--shadow);
-    margin-bottom: 34px;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: var(--shadow);
+  margin-bottom: 34px;
 }
 
 .form-heading {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
 }
 
 .form-icon {
-    width: 34px;
-    height: 34px;
-    display: grid;
-    place-items: center;
-    border-radius: 9px;
-    background: #f0edff;
-    color: var(--primary);
-    font-size: 20px;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: #f0edff;
+  color: var(--primary);
+  font-size: 20px;
 }
 
 .form-heading h2 {
-    margin: 0;
-    font-size: 14px;
+  margin: 0;
+  font-size: 14px;
 }
 
 .form-heading p {
-    margin: 4px 0 0;
-    color: var(--muted);
-    font-size: 11px;
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 11px;
 }
 
 .task-form {
-    display: flex;
-    gap: 10px;
+  display: flex;
+  gap: 10px;
 }
 
 .task-form input,
 .task-form select {
-    height: 43px;
-    padding: 0 13px;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    background: #fff;
-    color: var(--text);
-    font-size: 12px;
+  height: 43px;
+  padding: 0 13px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--text);
+  font-size: 12px;
 }
 
 .task-form input {
-    flex: 1;
-    min-width: 0;
+  flex: 1;
+  min-width: 0;
 }
 
 .task-form select {
-    min-width: 160px;
+  min-width: 160px;
 }
 
 .task-form input:focus,
 .task-form select:focus,
 .board-controls input:focus {
-    outline: none;
-    border-color: var(--primary);
-    box-shadow: 0 0 0 3px rgba(101,88,232,.1);
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(101, 88, 232, .1);
 }
 
 .add-button,
 .board-controls button {
-    height: 43px;
-    padding: 0 17px;
-    border: 0;
-    border-radius: 8px;
-    background: var(--primary);
-    color: #fff;
-    font-size: 12px;
-    font-weight: 700;
+  height: 43px;
+  padding: 0 17px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
 }
 
 .add-button:hover,
 .board-controls button:hover {
-    background: var(--primary-dark);
+  background: var(--primary-dark);
 }
 
 .form-note {
-    margin: 10px 0 0;
-    color: var(--muted);
-    font-size: 11px;
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 11px;
 }
 
 .form-note.error {
-    color: var(--high);
+  color: var(--high);
 }
 
 /* Board Toolbar */
+
 .board-toolbar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 13px;
 }
 
 .board-toolbar h2 {
-    margin: 0;
-    font-size: 17px;
+  margin: 0;
+  font-size: 17px;
 }
 
 .board-total {
-    color: var(--muted);
-    font-size: 11px;
+  color: var(--muted);
+  font-size: 11px;
 }
 
 .board-controls {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
 }
 
 .board-controls input {
-    flex: 1;
-    min-width: 0;
-    height: 42px;
-    padding: 0 13px;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    background: #fff;
-    color: var(--text);
-    font-size: 12px;
+  flex: 1;
+  min-width: 0;
+  height: 42px;
+  padding: 0 13px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--text);
+  font-size: 12px;
 }
 
 .board-controls button {
-    height: 42px;
+  height: 42px;
 }
 
 .board-section > .form-note {
-    margin: 0 0 13px;
+  margin: 0 0 13px;
 }
 
 /* Kanban Board */
+
 .board {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 17px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
 }
 
 .column {
-    min-height: 300px;
-    padding: 15px;
-    border: 1px solid var(--border);
-    border-radius: 13px;
-    background: #f9f9fc;
+  min-height: 300px;
+  padding: 15px;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  background: #f9f9fc;
 }
 
 .column-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
 }
 
 .column-title-wrap {
-    display: flex;
-    align-items: center;
-    gap: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .column-header h3 {
-    margin: 0;
-    font-size: 12px;
+  margin: 0;
+  font-size: 12px;
 }
 
 .column-indicator {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
 }
 
 .todo-indicator {
-    background: #8a83ec;
+  background: #8a83ec;
 }
 
 .progress-indicator {
-    background: #e4a33b;
+  background: #e4a33b;
 }
 
 .done-indicator {
-    background: #3aaf83;
+  background: #3aaf83;
 }
 
 .task-count {
-    min-width: 20px;
-    padding: 3px 6px;
-    border-radius: 10px;
-    background: #ececf4;
-    color: var(--muted);
-    text-align: center;
-    font-size: 10px;
-    font-weight: 700;
+  min-width: 20px;
+  padding: 3px 6px;
+  border-radius: 10px;
+  background: #ececf4;
+  color: var(--muted);
+  text-align: center;
+  font-size: 10px;
+  font-weight: 700;
 }
 
 .column-menu {
-    color: #a6a8b7;
-    letter-spacing: 2px;
+  color: #a6a8b7;
+  letter-spacing: 2px;
 }
 
 /* Task Cards */
+
 .card-list {
-    display: flex;
-    flex-direction: column;
-    gap: 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
 }
 
 .task-card {
-    padding: 14px;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    background: #fff;
-    box-shadow: 0 4px 12px rgba(36,39,73,.035);
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(36, 39, 73, .035);
 }
 
 .card-topline,
 .card-footer {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
 .priority {
-    padding: 4px 7px;
-    border-radius: 5px;
-    font-size: 9px;
-    font-weight: 800;
+  padding: 4px 7px;
+  border-radius: 5px;
+  font-size: 9px;
+  font-weight: 800;
 }
 
 .priority-high {
-    background: #fff0f1;
-    color: var(--high);
+  background: #fff0f1;
+  color: var(--high);
 }
 
 .priority-medium {
-    background: #fff7e9;
-    color: var(--medium);
+  background: #fff7e9;
+  color: var(--medium);
 }
 
 .priority-low {
-    background: #eaf8f2;
-    color: var(--low);
+  background: #eaf8f2;
+  color: var(--low);
 }
 
 .task-id {
-    color: #a0a2b0;
-    font-size: 9px;
+  color: #a0a2b0;
+  font-size: 9px;
 }
 
 .task-title {
-    margin: 13px 0;
-    font-size: 12px;
-    line-height: 1.5;
-    overflow-wrap: anywhere;
+  margin: 13px 0;
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
 .card-footer {
-    padding-top: 9px;
-    border-top: 1px solid #f0f0f5;
+  padding-top: 9px;
+  border-top: 1px solid #f0f0f5;
 }
 
 .card-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
 }
 
 .card-actions button {
-    padding: 6px 8px;
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    background: #fff;
-    color: #666981;
-    font-size: 9px;
+  padding: 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #fff;
+  color: #666981;
+  font-size: 9px;
 }
 
 .card-actions button:hover {
-    border-color: var(--primary);
-    color: var(--primary);
+  border-color: var(--primary);
+  color: var(--primary);
 }
 
 .card-actions .delete-button {
-    margin-left: auto;
-    color: var(--high);
+  margin-left: auto;
+  color: var(--high);
 }
 
 .empty-state {
-    margin: 0;
-    padding: 25px 8px;
-    border: 1px dashed #dfe0e9;
-    border-radius: 8px;
-    color: #a0a2b0;
-    text-align: center;
-    font-size: 11px;
+  margin: 0;
+  padding: 25px 8px;
+  border: 1px dashed #dfe0e9;
+  border-radius: 8px;
+  color: #a0a2b0;
+  text-align: center;
+  font-size: 11px;
 }
 
 /* Footer */
+
 .page-footer {
-    margin-top: 30px;
-    color: #a0a2b0;
-    text-align: center;
-    font-size: 10px;
+  margin-top: 30px;
+  color: #a0a2b0;
+  text-align: center;
+  font-size: 10px;
 }
 
 .page-footer span {
-    color: var(--primary);
+  color: var(--primary);
 }
 
 /* Accessibility */
+
 .sr-only {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 /* Responsive Design */
-@media (max-width: 850px) {
-    .board {
-        grid-template-columns: 1fr;
-    }
 
-    .column {
-        min-height: 160px;
-    }
+@media (max-width: 850px) {
+  .board {
+    grid-template-columns: 1fr;
+  }
+
+  .column {
+    min-height: 160px;
+  }
 }
 
 @media (max-width: 700px) {
-    .page-heading {
-        align-items: flex-start;
-        flex-direction: column;
-    }
+  .page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
 
-    .task-form {
-        flex-wrap: wrap;
-    }
+  .task-form {
+    flex-wrap: wrap;
+  }
 
-    .task-form input {
-        flex-basis: 100%;
-    }
+  .task-form input {
+    flex-basis: 100%;
+  }
 
-    .task-form select {
-        flex: 1;
-    }
+  .task-form select {
+    flex: 1;
+  }
 }
 
 @media (max-width: 480px) {
-    .topbar {
-        padding: 0 5%;
-    }
+  .topbar {
+    padding: 0 5%;
+  }
 
-    .workspace-label {
-        display: none;
-    }
+  .workspace-label {
+    display: none;
+  }
 
-    .main-content {
-        width: 92%;
-        margin-top: 28px;
-    }
+  .main-content {
+    width: 92%;
+    margin-top: 28px;
+  }
 
-    h1 {
-        font-size: 29px;
-    }
+  h1 {
+    font-size: 29px;
+  }
 
-    .add-task-panel {
-        padding: 16px;
-    }
+  .add-task-panel {
+    padding: 16px;
+  }
 
-    .task-form select,
-    .task-form button {
-        width: 100%;
-    }
+  .task-form select,
+  .task-form button {
+    width: 100%;
+  }
 
-    .board-controls {
-        align-items: stretch;
-        flex-direction: column;
-    }
+  .board-controls {
+    align-items: stretch;
+    flex-direction: column;
+  }
 
-    .board-controls button {
-        min-height: 42px;
-    }
+  .board-controls button {
+    min-height: 42px;
+  }
+}
+
+/* Week 4: Drag-and-Drop Feedback and Accessible Keyboard Focus */
+
+.task-card[draggable="true"] {
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.task-card[draggable="true"]:active {
+  cursor: grabbing;
+}
+
+.task-card.is-dragging {
+  opacity: .4;
+  transform: scale(.98);
+}
+
+.column {
+  transition: border-color .15s ease, background-color .15s ease, box-shadow .15s ease;
+}
+
+.column.drag-over {
+  border: 2px dashed var(--primary);
+  background: #f0edff;
+  box-shadow: inset 0 0 0 2px rgba(101, 88, 232, .08);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 3px solid rgba(101, 88, 232, .55);
+  outline-offset: 3px;
+}
+
+.card-actions button:focus-visible {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+@media (max-width: 850px) {
+  .board {
+    grid-template-columns: 1fr;
+  }
+
+  .column {
+    min-height: 150px;
+  }
+}
+
+@media (max-width: 375px) {
+  .main-content {
+    width: 92%;
+    margin: 24px auto;
+  }
+
+  .topbar {
+    height: 60px;
+  }
+
+  .page-heading {
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+
+  .add-task-panel {
+    padding: 14px;
+  }
+
+  .board-controls {
+    gap: 8px;
+  }
+
+  .board-controls input,
+  .board-controls button {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  .column {
+    padding: 12px;
+  }
+
+  .card-actions button {
+    font-size: 10px;
+    padding: 8px;
+  }
 }
